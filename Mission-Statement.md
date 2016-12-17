@@ -1,0 +1,2 @@
+We are KinematicSoup, we build interactive multi-user tools that accelerate the creation and delivery of virtual worlds, such as those used in games, television, and movies.
+Our current product on the market is called Scene Fusion. It is a plug-in and service for Unity3D users that helps them build worlds and get their games into market much faster. www.kinematicsoup.com/scene-fusion
